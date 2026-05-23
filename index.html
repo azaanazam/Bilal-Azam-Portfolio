@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>VoltageCuts | Premium Video Editing Portfolio</title>
+  <!-- Font Awesome & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">⚡ VOLTAGE CUTS</div>
+    <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#" data-page="home" class="nav-item active-link">HOME</a></li>
+      <li><a href="#" data-page="portfolio" class="nav-item">PORTFOLIO</a></li>
+      <li><a href="#" data-page="services" class="nav-item">SERVICES</a></li>
+      <li><a href="#" data-page="about" class="nav-item">ABOUT</a></li>
+      <li><a href="#" data-page="contact" class="nav-item">CONTACT</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="app">
+  <!-- HOME PAGE -->
+  <div id="home-page" class="page">
+    <div class="container">
+      <div class="hero">
+        <div class="hero-content">
+          <h1>Frame Alchemist <br> & Video Artisan</h1>
+          <p>High-impact cinematic editing, color grading & motion graphics. I turn raw footage into viral storytelling. 5+ years of pro editing for brands, creators & agencies.</p>
+          <div class="hero-stats">
+            <div class="stat"><span>200+</span><br>Projects</div>
+            <div class="stat"><span>98%</span><br>Client Sat.</div>
+            <div class="stat"><span>15+</span><br> Awards</div>
+          </div>
+          <a href="#" class="btn" data-page="portfolio" id="hero-portfolio-btn">View My Work →</a>
+        </div>
+        <div class="hero-media">
+          <video autoplay loop muted playsinline poster="https://cdn.pixabay.com/video/2023/07/13/172446-844746205_large.jpg">
+            <source src="https://cdn.pixabay.com/video/2023/07/13/172446-844746205_large.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <section>
+        <h2>Featured Edits</h2>
+        <div class="video-grid" id="featured-home-grid"></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO PAGE -->
+  <div id="portfolio-page" class="page hidden-page">
+    <div class="container">
+      <h2>Masterpiece Showreel</h2>
+      <p style="margin-bottom: 2rem;">Commercial | Music Videos | Documentary | Social Ads — each edit carries emotion and precision.</p>
+      <div class="video-grid" id="portfolio-full-grid"></div>
+    </div>
+  </div>
+
+  <!-- SERVICES PAGE -->
+  <div id="services-page" class="page hidden-page">
+    <div class="container">
+      <h2>Cutting-Edge Services</h2>
+      <div class="skills-flex" style="margin-top: 2rem;">
+        <div class="skill-card"><i class="fas fa-film"></i><h3>Cinematic Editing</h3><p>Story-driven cuts, rhythm & pacing</p></div>
+        <div class="skill-card"><i class="fas fa-palette"></i><h3>Color Grading</h3><p>DaVinci Resolve, cinematic LUTs</p></div>
+        <div class="skill-card"><i class="fas fa-music"></i><h3>Sound Design</h3><p>SFX, foley, immersive audio mix</p></div>
+        <div class="skill-card"><i class="fas fa-magic"></i><h3>VFX & Motion GFX</h3><p>After Effects, 3D titles, transitions</p></div>
+        <div class="skill-card"><i class="fas fa-video"></i><h3>Social Cuts</h3><p>Reels, TikTok, YT Shorts optimized</p></div>
+      </div>
+      <div style="margin-top: 3rem; background: #0f0f0f; border-radius: 28px; padding: 2rem;">
+        <h3 style="color:#ff9a3c;">⚡ Why choose Voltage?</h3>
+        <p>✔ Fast turnaround & unlimited revisions (premium) <br> ✔ 4K delivery, professional color science <br> ✔ NDA protection & story-first approach <br> ✔ work with international clients & agencies</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT PAGE -->
+  <div id="about-page" class="page hidden-page">
+    <div class="container">
+      <h2>Director's Cut</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>I'm Bilal Azam — visual storyteller & senior video editor. From raw documentary footage to high-energy commercials, I master the cut. I've collaborated with music labels, YouTubers (5M+ subs) and luxury brands. My toolkit: Premiere Pro, DaVinci Resolve, After Effects, and a pinch of obsession.</p>
+          <p>Every frame is treated with intention — let's make your vision unforgettable.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-vimeo-v"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="progress-item"><span>Premiere Pro</span><div class="progress-bar"><div class="progress-fill" style="width:95%"></div></div></div>
+          <div class="progress-item"><span>DaVinci Resolve</span><div class="progress-bar"><div class="progress-fill" style="width:90%"></div></div></div>
+          <div class="progress-item"><span>After Effects</span><div class="progress-bar"><div class="progress-fill" style="width:88%"></div></div></div>
+          <div class="progress-item"><span>Final Cut Pro</span><div class="progress-bar"><div class="progress-fill" style="width:80%"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT PAGE -->
+  <div id="contact-page" class="page hidden-page">
+    <div class="container">
+      <h2>Start Your Project</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p><i class="fas fa-envelope" style="color:#ff3a6f">bilalquix@gmail.com</i> </p>
+          <p><i class="fas fa-phone-alt"></i> 03432621060</p>
+          <p><i class="fas fa-clock"></i> Response within 12h — worldwide</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-behance"></i></a>
+            <a href="#"><i class="fab fa-dribbble"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+          <div style="margin-top: 2rem;">
+            <i class="fas fa-quote-left" style="font-size:2rem; opacity:0.5"></i>
+            <p style="font-style:italic">"He transformed our raw footage into a masterpiece — beyond expectations." – Sarah, Creative Director</p>
+          </div>
+        </div>
+        <div class="contact-form">
+          <input type="text" placeholder="Full Name" id="contact-name">
+          <input type="email" placeholder="Email Address" id="contact-email">
+          <textarea rows="4" placeholder="Project details / Video idea..." id="contact-msg"></textarea>
+          <button class="btn" id="sendMsgBtn">Send Brief →</button>
+          <p id="form-feedback" style="margin-top: 12px; font-size:0.8rem;"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>
+  © 2026 VOLTAGE CUTS — precision editing, relentless creativity.
+</footer>
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
